@@ -66,6 +66,14 @@ time. But on Bitcoin and Ether the weighted mid got the direction right just
 as often, to within 0.2 percentage points. Only on XRP did the model add
 something, about 2 points.
 
+**A later look at whole days tilts it, a little.** After the official test,
+I re-ran the same nine files using the whole day instead of the first 5
+million quotes. This was not part of the plan written in advance, so it does
+not count as the result. On whole days the model beat the mid on squared
+error 6 times, lost 2 and drew 1, and beat the weighted mid 8 times. But on
+plain average distance it still lost on every single file. More data seems
+to help it on big moves, never on the quiet majority.
+
 ## Why it might have failed
 
 My best guess, which I have not tested: the model answers "where will the
