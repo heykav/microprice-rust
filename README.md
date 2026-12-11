@@ -193,6 +193,36 @@ to 0.027 higher. Ten files from two months (January and March 2024) of one venue
 of "markets"; the honest summary is that whether the model beats the mid on
 MSE flips from day to day, and that the reason is not known.
 
+### Exploratory: the same nine files, whole days
+
+**Exploratory, not pre-registered.** Same code, files and settings as the
+replication above, except `--max-events` was left out, so each run uses the
+whole UTC day (8.7 to 34.6 million quotes) and the test set is the last 30%
+of the day, roughly 17:00 to 24:00 UTC. It answers one question the
+replication raised: was the 5-million-quote cut hiding something?
+
+| file (whole day) | quotes | MSE diff vs naive mid, h=10 | primary rule | vs weighted mid | MAE diff vs naive mid, h=10 |
+|---|---:|---|---|---|---|
+| [BTCUSDT-2024-03-05](results/binance-bookticker-BTCUSDT-2024-03-05-exploratory-fullday.md) | 34,588,320 | -4.852 [-5.451, -4.225] | better | better | +3.16 [+3.131, +3.191] |
+| [BTCUSDT-2024-03-12](results/binance-bookticker-BTCUSDT-2024-03-12-exploratory-fullday.md) | 21,497,793 | +8.619 [+8.072, +9.109] | worse | better | +3.938 [+3.91, +3.964] |
+| [BTCUSDT-2024-03-19](results/binance-bookticker-BTCUSDT-2024-03-19-exploratory-fullday.md) | 26,820,791 | -3.319 [-3.648, -2.985] | better | better | +3.169 [+3.153, +3.183] |
+| [ETHUSDT-2024-03-05](results/binance-bookticker-ETHUSDT-2024-03-05-exploratory-fullday.md) | 21,992,508 | -11.07 [-11.43, -10.74] | better | better | +1.132 [+1.115, +1.149] |
+| [ETHUSDT-2024-03-12](results/binance-bookticker-ETHUSDT-2024-03-12-exploratory-fullday.md) | 13,745,108 | -1.236 [-1.528, -0.9542] | better | better | +2.153 [+2.128, +2.174] |
+| [ETHUSDT-2024-03-19](results/binance-bookticker-ETHUSDT-2024-03-19-exploratory-fullday.md) | 19,418,762 | -6.368 [-6.561, -6.165] | better | better | +1.754 [+1.742, +1.766] |
+| [XRPUSDT-2024-03-05](results/binance-bookticker-XRPUSDT-2024-03-05-exploratory-fullday.md) | 11,000,825 | -0.02155 [-0.02367, -0.01985] | better | better | +0.1014 [+0.1003, +0.1026] |
+| [XRPUSDT-2024-03-12](results/binance-bookticker-XRPUSDT-2024-03-12-exploratory-fullday.md) | 8,700,396 | +0.000126 [-0.000801, +0.001024] | not distinguishable | better | +0.1172 [+0.1161, +0.1183] |
+| [XRPUSDT-2024-03-19](results/binance-bookticker-XRPUSDT-2024-03-19-exploratory-fullday.md) | 10,061,857 | +0.01612 [+0.01527, +0.01693] | worse | not distinguishable | +0.1572 [+0.1559, +0.1583] |
+
+On whole days the rule's output is 6 better, 2 worse, 1 not
+distinguishable, against 5 better and 4 worse on the pre-registered
+prefixes; on 5 of the 9 files the verdict changed. Against the weighted mid
+it is 8 better and 1 not distinguishable. MAE is still worse than the naive
+mid on every file. So the squared-error comparison leans further toward the
+micro-price when more data is used, while the absolute-error one does not
+move at all. This does not replace the pre-registered verdicts: the
+evening test window is a different regime from the morning one, and this
+analysis was chosen after seeing the replication.
+
 Releasing: 0.2.0 is prepared and dry-run verified but **not published**; see
 [`docs/releasing.md`](docs/releasing.md).
 

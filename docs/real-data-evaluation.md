@@ -387,3 +387,12 @@ as a result, because it was not this protocol; for the record it agreed on
 the one overlapping finding, that the naive mid had lower MAE than the
 micro-price on all nine days at horizons 1 and 10.)
 
+### Exploratory full-day runs (2026-12-11)
+
+Runs 14 to 22: the same nine files and command as runs 5 to 13, with
+`--max-events` omitted (whole day). Labelled exploratory per commitment 2;
+reports are `results/binance-bookticker-<SYMBOL>-<DATE>-exploratory-fullday.md`,
+each with a hand-added banner saying so. Primary-rule output: 6 better,
+2 worse (BTCUSDT 03-12, XRPUSDT 03-19), 1 not distinguishable (XRPUSDT 03-12).
+No other run was done.
+
