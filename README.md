@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset=".github/hud/strip.svg">
-  <source media="(prefers-color-scheme: light)" srcset=".github/hud/strip-light.svg">
-  <img src=".github/hud/strip.svg" width="100%" alt="microprice-rust header, part of github.com/heykav">
+  <source media="(prefers-color-scheme: dark)" srcset=".github/hud/strip.svg?v=brand">
+  <source media="(prefers-color-scheme: light)" srcset=".github/hud/strip-light.svg?v=brand">
+  <img src=".github/hud/strip.svg?v=brand" width="100%" alt="microprice-rust header, part of github.com/heykav">
 </picture>
 
 <p>
