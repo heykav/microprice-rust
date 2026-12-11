@@ -76,8 +76,5 @@ no return.
 
 ## Known rough edges (not blockers)
 
-- The README links to images under `docs/img/` with relative paths; those
-  images will not show on the crates.io page. Switching to absolute GitHub
-  URLs would fix it.
 - No minimum supported Rust version is declared, because none has been
   measured.

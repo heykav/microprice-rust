@@ -2,9 +2,9 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/img/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="docs/img/hero-light.svg">
-  <img src="docs/img/hero-light.svg" alt="MicroPrice-Rust banner: queue-imbalance micro-price estimation for limit order books, in Rust. An animated schematic shows the micro-price moving off the mid as bid and ask queues change; it is illustrative, not data. Status: research code. One real-data result (Binance BTCUSDT, one day) and synthetic data: the micro-price does not beat the naive mid on either.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heykav/microprice-rust/main/docs/img/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/heykav/microprice-rust/main/docs/img/hero-light.svg">
+  <img src="https://raw.githubusercontent.com/heykav/microprice-rust/main/docs/img/hero-light.svg" alt="MicroPrice-Rust banner: queue-imbalance micro-price estimation for limit order books, in Rust. An animated schematic shows the micro-price moving off the mid as bid and ask queues change; it is illustrative, not data. Status: research code. One real-data result (Binance BTCUSDT, one day) and synthetic data: the micro-price does not beat the naive mid on either.">
 </picture>
 </p>
 
@@ -63,7 +63,7 @@ is an interactive console over an embedded, pre-trained model (static; see
 [`site/README.md`](site/README.md) for exactly what that means).
 
 <p align="center">
-<a href="https://heykav.github.io/microprice-rust/"><img src="docs/img/site-demo.png" alt="Screenshot of the Micro-Price Terminal demo page: top-of-book inputs on the left, a model read-out with mid, weighted mid, the G* adjustment and the micro-price, and a plot of G* across the imbalance axis. The model behind it was trained on the project's synthetic generator." width="880"></a><br>
+<a href="https://heykav.github.io/microprice-rust/"><img src="https://raw.githubusercontent.com/heykav/microprice-rust/main/docs/img/site-demo.png" alt="Screenshot of the Micro-Price Terminal demo page: top-of-book inputs on the left, a model read-out with mid, weighted mid, the G* adjustment and the micro-price, and a plot of G* across the imbalance axis. The model behind it was trained on the project's synthetic generator." width="880"></a><br>
 <sub>The demo page (headless Chromium, 1280x800). The embedded model was trained on the project's <b>synthetic</b> generator, not on market data.</sub>
 </p>
 
@@ -228,17 +228,17 @@ Figures below are regenerated from the CLI output by [`scripts/make_figures.py`]
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/img/fig-mae-comparison-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="docs/img/fig-mae-comparison-light.png">
-  <img src="docs/img/fig-mae-comparison-light.png" alt="Horizontal bar chart of held-out mean absolute error in ticks on synthetic data at horizon 1: naive mid 0.0988, micro-price 0.1094, micro-price with symmetrization 0.1031, size-weighted mid 0.2974. The micro-price does not beat the naive mid." width="760">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heykav/microprice-rust/main/docs/img/fig-mae-comparison-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/heykav/microprice-rust/main/docs/img/fig-mae-comparison-light.png">
+  <img src="https://raw.githubusercontent.com/heykav/microprice-rust/main/docs/img/fig-mae-comparison-light.png" alt="Horizontal bar chart of held-out mean absolute error in ticks on synthetic data at horizon 1: naive mid 0.0988, micro-price 0.1094, micro-price with symmetrization 0.1031, size-weighted mid 0.2974. The micro-price does not beat the naive mid." width="760">
 </picture>
 </p>
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/img/fig-martingale-drift-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="docs/img/fig-martingale-drift-light.png">
-  <img src="docs/img/fig-martingale-drift-light.png" alt="Log-scale bar chart on synthetic data comparing the solver fixed-point residual (about 1e-10 ticks) with the one-step micro-price drift (about 1e-3 ticks by default, 1e-5 to 1e-6 with symmetrization). The residual is near zero by construction; the drift is not, so the recursion is not a martingale by construction." width="760">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heykav/microprice-rust/main/docs/img/fig-martingale-drift-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/heykav/microprice-rust/main/docs/img/fig-martingale-drift-light.png">
+  <img src="https://raw.githubusercontent.com/heykav/microprice-rust/main/docs/img/fig-martingale-drift-light.png" alt="Log-scale bar chart on synthetic data comparing the solver fixed-point residual (about 1e-10 ticks) with the one-step micro-price drift (about 1e-3 ticks by default, 1e-5 to 1e-6 with symmetrization). The residual is near zero by construction; the drift is not, so the recursion is not a martingale by construction." width="760">
 </picture>
 </p>
 
@@ -246,8 +246,8 @@ Figures below are regenerated from the CLI output by [`scripts/make_figures.py`]
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/img/imbalance-dark.svg">
-  <img src="docs/img/imbalance-light.svg" alt="Animated illustrative schematic, not data. An order book where more size on the bid moves the micro-price above the mid, balanced queues leave it on the mid, and more size on the ask moves it below. Beside it, four steps: discretize quotes into imbalance and spread states, estimate a Markov chain, solve for G star, output mid plus G star." width="900">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heykav/microprice-rust/main/docs/img/imbalance-dark.svg">
+  <img src="https://raw.githubusercontent.com/heykav/microprice-rust/main/docs/img/imbalance-light.svg" alt="Animated illustrative schematic, not data. An order book where more size on the bid moves the micro-price above the mid, balanced queues leave it on the mid, and more size on the ask moves it below. Beside it, four steps: discretize quotes into imbalance and spread states, estimate a Markov chain, solve for G star, output mid plus G star." width="900">
 </picture><br>
 <sub>Illustrative schematic of the idea, not data and not model output. The marker is drawn at the size-weighted mid for intuition; the library's adjustment comes from calibration.</sub>
 </p>
@@ -270,9 +270,9 @@ The calibrated `G*` for a synthetic-data model, by imbalance bucket and spread b
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/img/fig-gstar-heatmap-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="docs/img/fig-gstar-heatmap-light.png">
-  <img src="docs/img/fig-gstar-heatmap-light.png" alt="Two heatmaps of the calibrated G* adjustment in ticks over imbalance bucket and spread bucket, for default calibration and for symmetrized calibration, trained on synthetic data. Only the 2-tick spread row was visited in training (10 of 40 states); all other cells are hatched as never visited. The pattern is an artifact of the synthetic generator, not evidence about markets." width="900">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heykav/microprice-rust/main/docs/img/fig-gstar-heatmap-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/heykav/microprice-rust/main/docs/img/fig-gstar-heatmap-light.png">
+  <img src="https://raw.githubusercontent.com/heykav/microprice-rust/main/docs/img/fig-gstar-heatmap-light.png" alt="Two heatmaps of the calibrated G* adjustment in ticks over imbalance bucket and spread bucket, for default calibration and for symmetrized calibration, trained on synthetic data. Only the 2-tick spread row was visited in training (10 of 40 states); all other cells are hatched as never visited. The pattern is an artifact of the synthetic generator, not evidence about markets." width="900">
 </picture>
 </p>
 
@@ -324,9 +324,9 @@ replication. Known differences:
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/img/architecture-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="docs/img/architecture-light.svg">
-  <img src="docs/img/architecture-light.svg" alt="Crate dependency diagram. microprice-cli depends on eval, calibration and data; microprice-python, a separate Cargo workspace built with maturin, depends on calibration and data; eval depends on calibration; calibration and data depend on microprice-core, which has no dependency besides thiserror." width="900">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heykav/microprice-rust/main/docs/img/architecture-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/heykav/microprice-rust/main/docs/img/architecture-light.svg">
+  <img src="https://raw.githubusercontent.com/heykav/microprice-rust/main/docs/img/architecture-light.svg" alt="Crate dependency diagram. microprice-cli depends on eval, calibration and data; microprice-python, a separate Cargo workspace built with maturin, depends on calibration and data; eval depends on calibration; calibration and data depend on microprice-core, which has no dependency besides thiserror." width="900">
 </picture>
 </p>
 
