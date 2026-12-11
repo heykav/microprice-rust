@@ -69,9 +69,12 @@ is an interactive console over an embedded, pre-trained model (static; see
 
 ## Real-data result
 
-**Result: on this data the micro-price does not beat the naive mid, and at the
-pre-registered primary comparison it is worse.** This is the whole result of
-the pre-registered run; nothing was tuned after seeing it.
+**Result: on the first file the micro-price is worse than the naive mid at
+the pre-registered primary comparison. Repeated with identical settings on
+9 more asset-days (below), it is better on 5 and worse on 4: not reliably
+better than the mid, and worse on mean absolute error every time.** Nothing
+was tuned after seeing any result. Plain-English write-up:
+[`docs/negative-result.md`](docs/negative-result.md).
 
 | | |
 |---|---|
@@ -134,6 +137,45 @@ The wall-clock rows favour the micro-price on MSE. They are additional
 analyses (the model is calibrated event-to-event and asked about a time scale
 it was not fitted for), they are not the primary comparison, and they are
 reported because they were run, not because they change the verdict.
+
+### Replication: 3 assets x 3 days, same pre-registered settings
+
+Run 2026-12-11, on commit `b4bf704` code (no model or evaluation logic
+changed). BTCUSDT, ETHUSDT and XRPUSDT USD-M perpetual futures on 2024-03-05,
+2024-03-12 and 2024-03-19: three Tuesdays one week apart, chosen before any of
+them was evaluated. Every zip matched its published `.CHECKSUM`. Tick sizes
+0.1 / 0.01 / 0.0001 come from today's exchange `PRICE_FILTER` and were
+confirmed for 2024 by the grid check (zero off-grid rows in all nine runs).
+Exactly the fetch script's command: `--format binance-bookticker
+--skip-invalid-rows --max-events 5000000`, all other settings default. So
+each run uses only the first 5,000,000 quotes of the day, which is 3.6 to 14
+hours depending on how busy the day was. No other symbol, date or setting
+was run on this code.
+
+| file | quotes used (span) | 1-tick spread | MSE diff vs naive mid, h=10 | vs weighted mid, h=10 | MAE micro / mid, h=10 | primary decision |
+|---|---|---|---|---|---|---|
+| [BTCUSDT-2024-03-05](results/binance-bookticker-BTCUSDT-2024-03-05.md) | 5,000,000 (3.6 h) | 96.4% | +6.518 [+5.775, +7.262] | +4.715 [+2.677, +6.532] | 7.377 / 3.491 | **worse** |
+| [BTCUSDT-2024-03-12](results/binance-bookticker-BTCUSDT-2024-03-12.md) | 5,000,000 (8.5 h) | 96.0% | +11.01 [+10.51, +11.5] | +11.8 [+11.03, +12.63] | 5.510 / 1.762 | **worse** |
+| [BTCUSDT-2024-03-19](results/binance-bookticker-BTCUSDT-2024-03-19.md) | 5,000,000 (4.1 h) | 90.1% | -1.663 [-2.423, -0.8993] | -5.708 [-9.011, -2.898] | 7.498 / 4.291 | **better** |
+| [ETHUSDT-2024-03-05](results/binance-bookticker-ETHUSDT-2024-03-05.md) | 5,000,000 (4.7 h) | 96.3% | -2.176 [-2.564, -1.789] | -3.687 [-6.143, -1.805] | 4.926 / 3.031 | **better** |
+| [ETHUSDT-2024-03-12](results/binance-bookticker-ETHUSDT-2024-03-12.md) | 5,000,000 (11.7 h) | 95.7% | +0.9354 [+0.6455, +1.221] | +1.442 [+0.7629, +2.017] | 4.178 / 2.082 | **worse** |
+| [ETHUSDT-2024-03-19](results/binance-bookticker-ETHUSDT-2024-03-19.md) | 5,000,000 (6.1 h) | 92.2% | -4.998 [-5.362, -4.622] | -2.983 [-3.387, -2.556] | 5.166 / 3.264 | **better** |
+| [XRPUSDT-2024-03-05](results/binance-bookticker-XRPUSDT-2024-03-05.md) | 5,000,000 (13.6 h) | 98.5% | +0.004569 [+0.003877, +0.005273] | -0.005424 [-0.005929, -0.0051] | 0.209 / 0.081 | **worse** |
+| [XRPUSDT-2024-03-12](results/binance-bookticker-XRPUSDT-2024-03-12.md) | 5,000,000 (14.1 h) | 97.9% | -0.0033 [-0.004101, -0.002482] | -0.01312 [-0.01505, -0.01168] | 0.248 / 0.135 | **better** |
+| [XRPUSDT-2024-03-19](results/binance-bookticker-XRPUSDT-2024-03-19.md) | 5,000,000 (9.7 h) | 98.1% | -0.002393 [-0.003322, -0.00145] | -0.004771 [-0.006756, -0.003515] | 0.301 / 0.171 | **better** |
+
+
+Count of pre-registered decisions over all 10 files (including 2024-01-15):
+**5 better, 5 worse, 0 not distinguishable**. Secondary (vs weighted mid):
+6 better, 4 worse. On MAE at horizon 10 the micro-price is worse than the
+naive mid on all 10. Direction accuracy is 0.80 to 0.94; on BTCUSDT and
+ETHUSDT it is within 0.002 of the weighted mid's, and on XRPUSDT it is 0.017
+to 0.027 higher. Ten files from two months (January and March 2024) of one venue are not a sample
+of "markets"; the honest summary is that whether the model beats the mid on
+MSE flips from day to day, and that the reason is not known.
+
+Releasing: 0.2.0 is prepared and dry-run verified but **not published**; see
+[`docs/releasing.md`](docs/releasing.md).
 
 ### Live recording check
 
