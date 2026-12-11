@@ -18,6 +18,13 @@
   <a href="https://github.com/heykav"><img src="https://img.shields.io/badge/More%20by-heykav-161715?style=for-the-badge&labelColor=0d0e0c" alt="More projects by heykav"></a>
 </p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/showreel.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/img/showreel-light.svg">
+  <img src="docs/img/showreel.svg" width="100%" alt="An animated terminal that walks through microprice-rust's pipeline stage by stage, beside an animated sketch of what it does. Decorative, not output.">
+</picture>
+
+
 
 Queue-imbalance micro-price estimation for limit order books, in Rust. Given
 a stream of best bid / best ask quotes (price and size), it calibrates a
