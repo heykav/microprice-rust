@@ -285,6 +285,12 @@ Figures below are regenerated from the CLI output by [`scripts/make_figures.py`]
 
 ## How it works
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/microprice.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/img/microprice-light.svg">
+  <img src="docs/img/microprice.svg" width="100%" alt="Micro-price mechanism in four steps: book state bucketed by imbalance and spread, transitions counted into Q and G1, G* solved by fixed-point iteration, micro-price equals mid plus G*. Grid and offsets are illustrative.">
+</picture>
+
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heykav/microprice-rust/main/docs/img/imbalance-dark.svg">
