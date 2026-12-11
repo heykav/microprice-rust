@@ -1,8 +1,8 @@
 # Real-data evaluation protocol
 
-**Status: one real-data result exists** (Binance USD-M BTCUSDT, 2024-01-15;
-see the README's "Real-data result" and the run log at the end of this
-document). This document was written, and committed, before any real-data
+**Status: ten real-data results exist** (Binance USD-M BTCUSDT 2024-01-15,
+then BTCUSDT, ETHUSDT and XRPUSDT on 2024-03-05, -12 and -19; see the README's
+"Real-data result" and the run log at the end of this document). This document was written, and committed, before any real-data
 number was produced by this project, and the protocol below was not changed
 afterwards. The result is negative: the calibrated micro-price is worse than
 the naive mid at the primary comparison. Historical note: when the protocol
@@ -355,3 +355,35 @@ Run 1 output: primary comparison worse than the naive mid, secondary worse
 than the weighted mid. No other symbol, date or setting was run. The result
 covers only the first 6.4 hours of that day because of the `--max-events`
 default.
+
+### Replication runs (2026-12-11)
+
+On code from commit `b4bf704` (no model or evaluation change since `6787864`).
+Symbols and dates were fixed before any was evaluated: the three most liquid
+USD-M perpetuals with distinct price scales, on three Tuesdays one week apart.
+Each zip's SHA-256 matched its `.CHECKSUM`. Tick sizes (BTCUSDT 0.1, ETHUSDT
+0.01, XRPUSDT 0.0001) were read from `exchangeInfo` `PRICE_FILTER` on
+2026-12-11; all nine files had zero off-grid rows, which supports the same
+values in March 2024. Each was streamed from the zip into exactly
+`evaluate-csv --format binance-bookticker --tick-size <T> --skip-invalid-rows
+--max-events 5000000 --report-md results/binance-bookticker-<SYMBOL>-<DATE>.md`.
+
+| # | label | file | primary decision (h=10, MSE vs naive mid) |
+|---|---|---|---|
+| 5 | pre-registered settings | BTCUSDT 2024-03-05 | worse |
+| 6 | pre-registered settings | BTCUSDT 2024-03-12 | worse |
+| 7 | pre-registered settings | BTCUSDT 2024-03-19 | better |
+| 8 | pre-registered settings | ETHUSDT 2024-03-05 | better |
+| 9 | pre-registered settings | ETHUSDT 2024-03-12 | worse |
+| 10 | pre-registered settings | ETHUSDT 2024-03-19 | better |
+| 11 | pre-registered settings | XRPUSDT 2024-03-05 | worse |
+| 12 | pre-registered settings | XRPUSDT 2024-03-12 | better |
+| 13 | pre-registered settings | XRPUSDT 2024-03-19 | better |
+
+No other run was done on this code. (Before finding this protocol, an
+earlier draft of this work ran a separate, now-discarded evaluator over the
+same nine full days, using MAE, direction and Brier only. It is not reported
+as a result, because it was not this protocol; for the record it agreed on
+the one overlapping finding, that the naive mid had lower MAE than the
+micro-price on all nine days at horizons 1 and 10.)
+

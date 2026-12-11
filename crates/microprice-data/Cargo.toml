@@ -26,3 +26,6 @@ parquet = { version = "60", optional = true, default-features = false, features 
 # it. Named distinctly from the `parquet` optional dependency itself to
 # avoid Cargo's implicit-feature-name collision with `dep:parquet`.
 parquet-ingestion = ["dep:arrow", "dep:parquet"]
+
+[package.metadata.docs.rs]
+all-features = true

@@ -86,7 +86,7 @@ checksum = "cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98"
 
 [[package]]
 name = "microprice-calibration"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "bincode",
  "microprice-core",
@@ -97,14 +97,14 @@ dependencies = [
 
 [[package]]
 name = "microprice-core"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "thiserror",
 ]
 
 [[package]]
 name = "microprice-data"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "microprice-core",
  "rand",
