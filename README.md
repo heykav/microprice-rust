@@ -8,6 +8,17 @@
 </picture>
 </p>
 
+<p align="center">
+  <a href="https://heykav.github.io/microprice-rust/"><img src="https://img.shields.io/badge/Open%20the%20live%20demo-microprice--rust-00FF66?style=for-the-badge&labelColor=0d0e0c" alt="Open the live microprice-rust demo"></a>
+  &nbsp;&nbsp;
+  <a href="#quickstart"><img src="https://img.shields.io/badge/Run%20locally-Quickstart-161715?style=for-the-badge&labelColor=0d0e0c" alt="Run microprice-rust locally"></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/heykav/microprice-rust/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-view-161715?style=for-the-badge&labelColor=0d0e0c" alt="View the license"></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/heykav"><img src="https://img.shields.io/badge/More%20by-heykav-161715?style=for-the-badge&labelColor=0d0e0c" alt="More projects by heykav"></a>
+</p>
+
+
 Queue-imbalance micro-price estimation for limit order books, in Rust. Given
 a stream of best bid / best ask quotes (price and size), it calibrates a
 Markov-chain model over discretized (imbalance, spread) states and outputs
@@ -433,3 +444,16 @@ synthetic-and-labelled data.
 ## License
 
 MIT, see [`LICENSE`](LICENSE).
+
+## More from heykav
+
+Other things I have built, in the same spirit: each README says what the code does not do.
+
+<p align="center">
+<a href="https://github.com/heykav/fpga-sim-core"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heykav/heykav/main/assets/cards/fpga-sim-core.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/heykav/heykav/main/assets/cards/fpga-sim-core-light.svg"><img src="https://raw.githubusercontent.com/heykav/heykav/main/assets/cards/fpga-sim-core.svg" width="49%" alt="fpga-sim-core"></picture></a>
+<a href="https://github.com/heykav/quantdeck"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heykav/heykav/main/assets/cards/quantdeck.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/heykav/heykav/main/assets/cards/quantdeck-light.svg"><img src="https://raw.githubusercontent.com/heykav/heykav/main/assets/cards/quantdeck.svg" width="49%" alt="quantdeck"></picture></a>
+<a href="https://github.com/heykav/vanna"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heykav/heykav/main/assets/cards/vanna.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/heykav/heykav/main/assets/cards/vanna-light.svg"><img src="https://raw.githubusercontent.com/heykav/heykav/main/assets/cards/vanna.svg" width="49%" alt="vanna"></picture></a>
+<a href="https://github.com/heykav/volfit"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heykav/heykav/main/assets/cards/volfit.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/heykav/heykav/main/assets/cards/volfit-light.svg"><img src="https://raw.githubusercontent.com/heykav/heykav/main/assets/cards/volfit.svg" width="49%" alt="volfit"></picture></a>
+</p>
+
+<p align="center"><a href="https://github.com/heykav">github.com/heykav</a> · <a href="https://krishnaanubhav.com">krishnaanubhav.com</a> · <a href="https://krishnaanubhav.com/newsletter/">Newsletter</a></p>
