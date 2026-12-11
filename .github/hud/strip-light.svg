@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="96" viewBox="0 0 1280 96" role="img" aria-labelledby="t">
 <title id="t">MicroPrice-Rust, part of github.com/heykav</title>
 <defs>
-<linearGradient id="bgG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4F5F2"/><stop offset="1" stop-color="#eceeea"/></linearGradient>
-<linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00A84A"/><stop offset=".7" stop-color="#5f9a00"/><stop offset="1" stop-color="#5f9a00" stop-opacity=".2"/></linearGradient>
-<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#e2e3df" stroke-width="1"/></pattern>
-<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#111211" opacity=".035"/></pattern>
+<linearGradient id="bgG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f5f7fc"/><stop offset="1" stop-color="#e9eef8"/></linearGradient>
+<linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0077c8"/><stop offset=".5" stop-color="#c4127f"/><stop offset="1" stop-color="#1f8f2d"/></linearGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#d3dbef" stroke-width="1"/></pattern>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#0a1230" opacity=".035"/></pattern>
 <clipPath id="clip"><rect width="1280" height="96" rx="16"/></clipPath>
 <filter id="glow"><feOffset dx="0" dy="0"/></filter>
 </defs><style>
-.f{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}.s{font-family:Georgia,'Times New Roman',serif}
+.f{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
 .blink{animation:blink 1.1s steps(1) infinite}
 .pulse{animation:pulse 2.6s ease-in-out infinite}
 .sweep{animation:sweep 5.5s linear infinite}
@@ -26,10 +26,10 @@
 </style>
 <g clip-path="url(#clip)">
 <rect width="1280" height="96" fill="url(#bgG)"/><rect width="1280" height="96" fill="url(#grid)" opacity=".5"/><rect width="1280" height="96" fill="url(#scan)"/>
-<rect class="sweep" width="160" height="96" fill="#00A84A" opacity=".07"/>
+<rect class="sweep" width="160" height="96" fill="#0077c8" opacity=".07"/>
 <rect y="93" width="1280" height="3" fill="url(#neon)"/>
-<text x="40" y="38" class="f" font-size="13" fill="#00A84A" letter-spacing="4">// MICROSTRUCTURE RESEARCH<tspan fill="#00A84A" class="blink"> ●</tspan></text>
-<text x="40" y="72" class="s" font-size="28" font-weight="800" fill="#111211">MicroPrice-Rust</text>
-<text x="1240" y="58" text-anchor="end" class="f" font-size="13" fill="#54564f" letter-spacing="2">HEYKAV / LAUNCH BAY  <tspan fill="#5f9a00">◆</tspan></text>
-<g transform="translate(940 48)"><g class="spin"><circle r="26" fill="none" stroke="#5f9a00" stroke-width="2" stroke-dasharray="30 10"/></g><circle r="4" fill="#00A84A" filter="url(#glow)"/></g>
+<text x="40" y="38" class="f" font-size="13" fill="#0077c8" letter-spacing="4">// MICROSTRUCTURE RESEARCH<tspan fill="#1f8f2d" class="blink"> ●</tspan></text>
+<text x="40" y="72" class="s" font-size="28" font-weight="800" fill="#0a1230">MicroPrice-Rust</text>
+<text x="1240" y="58" text-anchor="end" class="f" font-size="13" fill="#4f5b7d" letter-spacing="2">HEYKAV / LAUNCH BAY  <tspan fill="#c4127f">◆</tspan></text>
+<g transform="translate(940 48)"><g class="spin"><circle r="26" fill="none" stroke="#c4127f" stroke-width="2" stroke-dasharray="30 10"/></g><circle r="4" fill="#0077c8" filter="url(#glow)"/></g>
 </g></svg>

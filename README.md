@@ -7,10 +7,10 @@
 </picture>
 
 <p>
-<a href="https://heykav.github.io/microprice-rust/"><img src="https://img.shields.io/badge/live-demo-00FF66?style=for-the-badge&labelColor=090A09" alt="live: demo" /></a>
-<a href="https://github.com/heykav/microprice-rust"><img src="https://img.shields.io/badge/built%20with-Rust-B6FF2E?style=for-the-badge&labelColor=090A09&logo=rust" alt="built with: Rust" /></a>
-<a href="https://github.com/heykav/microprice-rust/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-see%20LICENSE-00FF66?style=for-the-badge&labelColor=090A09" alt="license: see LICENSE" /></a>
-<a href="https://github.com/heykav"><img src="https://img.shields.io/badge/more-heykav-F4F5F2?style=for-the-badge&labelColor=090A09" alt="more: heykav" /></a>
+<a href="https://heykav.github.io/microprice-rust/"><img src="https://img.shields.io/badge/live-demo-00e5ff?style=for-the-badge&labelColor=05060d" alt="live: demo" /></a>
+<a href="https://github.com/heykav/microprice-rust"><img src="https://img.shields.io/badge/built%20with-Rust-ff2bd6?style=for-the-badge&labelColor=05060d&logo=rust" alt="built with: Rust" /></a>
+<a href="https://github.com/heykav/microprice-rust/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-see%20LICENSE-7cff6b?style=for-the-badge&labelColor=05060d" alt="license: see LICENSE" /></a>
+<a href="https://github.com/heykav"><img src="https://img.shields.io/badge/more-heykav-e8f1ff?style=for-the-badge&labelColor=05060d" alt="more: heykav" /></a>
 </p>
 
 <sub><a href="#quickstart">Quickstart</a> · <a href="#real-data-result">Real-data result</a> · <a href="#what-was-measured-on-synthetic-data">What was measured on synthetic data</a> · <a href="#how-it-works">How it works</a> · <a href="#departures-from-the-paper">Departures from the paper</a> · <a href="#workspace">Workspace</a> · <a href="#correctness-evidence">Correctness evidence</a></sub>
